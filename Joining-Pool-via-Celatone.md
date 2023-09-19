@@ -16,7 +16,7 @@ Currently, Osmosis frontend haven't yet support this. Since it's a smart contrac
 
 ### 1. Find the pool in Celatone's Pools Page
 
-[pools page](https://celatone.osmosis.zone/osmosis-1/pools).
+[pools page](https://celatone.osmosis.zone/osmosis-1/pools)
 
 Note that:
 - Select "Pool with unsupported tokens" tab if you can't find the pool you are looking for
